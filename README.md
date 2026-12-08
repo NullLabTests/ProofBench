@@ -218,6 +218,14 @@ either project; design ideas are attributed there.
 CI runs the offline suite with no network, no models, and no privileged
 virtualization (`.github/workflows/ci.yml`).
 
+## Related NullLabTests work
+
+- [AlgoLab](https://github.com/NullLabTests/AlgoLab) — bounded, reproducible autonomous AI algorithm-discovery laboratory (hypothesis → experiment → statistical gate → knowledge loop).
+- [jlens-workspace](https://github.com/NullLabTests/jlens-workspace) — J-lens/global-workspace interpretability toy for reading/perturbing internal model directions.
+- [Neuralese](https://github.com/NullLabTests/Neuralese) — harness for externalizing latent representations as inspectable RVQ code artifacts (monitorability/red-teaming).
+
+Shared theme: strong claims about improvement, internal reasoning, or emergent swarm behavior should be backed by bounded, reproducible, inspectable evidence.
+
 ## License
 
 MIT — see `LICENSE`. This project incorporates no code from the upstream
